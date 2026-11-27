@@ -1,0 +1,5 @@
+recognition:
+  provider: mock
+  baidu:
+    api-key:
+      secret-key
